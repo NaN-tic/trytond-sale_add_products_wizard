@@ -48,3 +48,7 @@ msgstr "Afegeix"
 msgctxt "wizard_button:sale.add_products,select_products,end:"
 msgid "Cancel"
 msgstr "Cancel·la"
+
+msgctxt "model:sale.add_products.select_products,string:"
+msgid "Sale Add Products Select Products"
+msgstr "Afegeix productes a les vendes - Selecció de productes"
