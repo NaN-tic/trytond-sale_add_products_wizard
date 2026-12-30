@@ -49,3 +49,7 @@ msgstr "Añadir"
 msgctxt "wizard_button:sale.add_products,select_products,end:"
 msgid "Cancel"
 msgstr "Cancelar"
+
+msgctxt "model:sale.add_products.select_products,string:"
+msgid "Sale Add Products Select Products"
+msgstr "Añadir productos a las ventas - Selección de productos"
